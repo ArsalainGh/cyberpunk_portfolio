@@ -1,6 +1,6 @@
 document.addEventListener('contextmenu', function(e) {
     e.preventDefault(); // Disables the right-click menu
-    alert("don't try i know what kind of man you are");  // Shows your custom message
+    alert("don't try to inspect me the old method");  // Shows your custom message
   });
 
 /* ============================================================
